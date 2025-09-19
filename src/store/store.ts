@@ -10,7 +10,7 @@ export const store = configureStore({
     watchlist: watchlistReducer,
     [mediaApi.reducerPath]: mediaApi.reducer,
   },
-  middleware: (getDefault) => getDefault().concat(mediaApi.middleware),
+  middleware: (getDefault) => getDefault().concat(mediaApi.middleware)
 });
 
 // Types
